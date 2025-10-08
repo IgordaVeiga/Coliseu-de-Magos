@@ -8,7 +8,7 @@ Jogo em que magos lutam para decidir qual a melhor escola de magia
   
 </div>
 
-Após baixar o compactado, extraia o arquivo e rode o jogo.
+Após baixar o compactado, extraia o arquivo e rode o jogo no terminal do VS Code (Visual studio Code necessário)
 
 <div align="center">
 
